@@ -22,7 +22,7 @@ with automatic page numbers, and the photos are placed in it.
 | Layers | **Layout** holds everything that prints. **Notes** is a non-printing layer with the planning notes: each note sits on the pasteboard beside its page, and the decisions log sits to the left of the cover. Hide the Notes layer to get a clean view. |
 | Placeholders | The "cover artwork: open" label and the p. 11 dashed outline and label are set to non-printing (Attributes panel). They show on screen but never print. |
 
-**Paragraph styles:** Body Typed, Contents Head, Contents Entry, Folio, Folio Tennis, Cover Mono,
+**Paragraph styles:** Body Typed, Typed Heading, Typed Section Label, Contents Head, Contents Entry, Folio, Folio Tennis, Cover Mono,
 Cover Mono Large, Cover Title, Back Mono, Back Quote, Tennis Running Head, Tennis Running Head
 Centered, Tennis Title Lead, Tennis Title, Tennis Section Label, Tennis Heading, Tennis Body,
 Tennis Close Lead, Tennis Close, Tennis Byline, Placeholder Label, and Note Head / Body / Open /
@@ -32,6 +32,24 @@ Edit / Decided for the planning notes. Change a style once and every page that u
 Cover Ink #F1EFE8 · Cover Mono #C6CBD3 · Back Green #1C4332 · Back Ink #F2EEE3 · Back Mono #D1D8CD ·
 Cream Paper #F6F3E8 · Typed Ink #072533 · Folio Grey #747474 · Tennis Ink #172421 · Tennis Label
 #5D6A63 · Contents Head #404854 · Contents Entry #7D7C75, plus three note colours.
+
+## Typed pages (pp. 3–10)
+
+The typed stories use the tennis story layout: two columns on the same margins, gutter and type
+size as the tennis pages. **Body Typed** now has the tennis body metrics (Crimson Pro 2.65 cqw on
+3.35 cqw leading, ragged right, no hyphenation) in the Typed Ink colour.
+
+- **Headings:** each story opens with a heading placed like the tennis headings: *Fractured
+  Fluidity* (p. 3), *A Developmental Playground* (p. 5) and, on p. 9, *Fractured Fluidity* with a
+  small "Continued" label above it. The titles come from the printed contents. Styles: **Typed
+  Heading** and **Typed Section Label**. Pages that continue a story start higher, where the
+  heading would otherwise be.
+- **Balanced columns:** each page has one "Start in Next Column" break at the midpoint of its text,
+  so the two columns end together. The break sits on a paragraph that was cut in two (the body
+  style has no indent or space-before, so the cut is invisible). When you edit the text on one of
+  these pages, move or remove that setting (Paragraph panel › Keep Options › Start Paragraph).
+- Not added: running heads on the typed pages (the tennis pages have one). Say so if you want
+  them.
 
 ## Photos
 
@@ -64,7 +82,7 @@ Cream Paper #F6F3E8 · Typed Ink #072533 · Folio Grey #747474 · Tennis Ink #17
   imported all 20 pages, the fonts, colours and photos, and the page-by-page comparison against
   the HTML matched.
 - **Adobe InDesign 22 (cloud render):** the file opens as exactly 20 pages in the right order,
-  with the photos, the two-column text, the master page numbers (left and right pages) and the
+  with the photos, the two-column text (typed and tennis pages), the story headings, the master page numbers (left and right pages) and the
   bleed fields all in place. The non-printing notes and placeholders stay out of the output.
   Adobe's render server does not have Crimson Pro, Open Sans or Courier Prime, so it set the text
   in a substitute font. That check covers structure and positions, not the real typography.

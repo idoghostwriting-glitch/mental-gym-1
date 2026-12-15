@@ -63,6 +63,10 @@ Cream Paper #F6F3E8 · Typed Ink #072533 · Folio Grey #747474 · Tennis Ink #17
 - **Independent import:** the file was opened in Scribus 1.6, an independent IDML importer. It
   imported all 20 pages, the fonts, colours and photos, and the page-by-page comparison against
   the HTML matched.
-- **Not tested:** the file has not been opened in Adobe InDesign itself yet. On first open, check
-  the master page numbers, the column breaks on pp. 12–19, and the first-line positions against
-  the HTML.
+- **Adobe InDesign 22 (cloud render):** the file opens as exactly 20 pages in the right order,
+  with the photos, the two-column text, the master page numbers (left and right pages) and the
+  bleed fields all in place. The non-printing notes and placeholders stay out of the output.
+  Adobe's render server does not have Crimson Pro, Open Sans or Courier Prime, so it set the text
+  in a substitute font. That check covers structure and positions, not the real typography.
+  On your machine, with the fonts installed, compare the line breaks and the first-line
+  positions against the HTML.

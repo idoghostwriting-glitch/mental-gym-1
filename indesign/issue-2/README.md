@@ -22,7 +22,7 @@ with automatic page numbers, and the photos are placed in it.
 | Layers | **Layout** holds everything that prints. **Notes** is a non-printing layer with the planning notes: each note sits on the pasteboard beside its page, and the decisions log sits to the left of the cover. Hide the Notes layer to get a clean view. |
 | Placeholders | The "cover artwork: open" label and the p. 11 dashed outline and label are set to non-printing (Attributes panel). They show on screen but never print. |
 
-**Paragraph styles:** Body Typed, Typed Heading, Typed Section Label, Contents Head, Contents Entry, Folio, Folio Tennis, Cover Mono,
+**Paragraph styles:** Body Typed, Typed Heading, Typed Section Label, Typed Running Head, Contents Head, Contents Entry, Folio, Folio Tennis, Cover Mono,
 Cover Mono Large, Cover Title, Back Mono, Back Quote, Tennis Running Head, Tennis Running Head
 Centered, Tennis Title Lead, Tennis Title, Tennis Section Label, Tennis Heading, Tennis Body,
 Tennis Close Lead, Tennis Close, Tennis Byline, Placeholder Label, and Note Head / Body / Open /
@@ -48,8 +48,11 @@ size as the tennis pages. **Body Typed** now has the tennis body metrics (Crimso
   so the two columns end together. The break sits on a paragraph that was cut in two (the body
   style has no indent or space-before, so the cut is invisible). When you edit the text on one of
   these pages, move or remove that setting (Paragraph panel › Keep Options › Start Paragraph).
-- Not added: running heads on the typed pages (the tennis pages have one). Say so if you want
-  them.
+- **Running heads:** every typed page carries one at the top left, in the tennis running-head
+  position and look (small caps, tracked). It is the title of the story the page belongs to:
+  *Fractured Fluidity* (pp. 3–4 and 9–10) or *A Developmental Playground* (pp. 5–8). Style:
+  **Typed Running Head**. On a story's first page it repeats the heading below it; delete it there
+  if you don't want that.
 
 ## Photos
 
